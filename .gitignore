@@ -1,0 +1,13 @@
+# Gradle build 
+/build
+.gradle
+
+# Local configuration
+local.properties
+.idea/workspace.xml
+.idea/libraries/
+*.iml
+
+# Other files
+.DS_Store
+*.log
